@@ -1,16 +1,10 @@
-fun main(){
-    var cal = Calculator(55,75)
-    println(cal.add())
-    
+fun main() {
+    val calculator = Calculator(55, 75)
+    println(calculator.add())
 }
 
-class Calculator(var a:Int,var b:Int){
-    
-    fun add(var sum:Int){
-         sum=a+b //val cannot be reassigned we have finally encountered
-         //will check from here,dont worry bubbu
-        // return sum
-    }
+class Calculator(var a: Int, var b: Int) {
+    fun add(): Int = a + b
 }
 /**
  * PS C:\Users\STEFFI\Downloads\KotlinBasics> kotlinc MainfunctionCallWithClassMethod.kt -include-runtime -d MainfunctionCallWithClassMethod.jar
